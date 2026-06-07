@@ -75,7 +75,7 @@ A. Governing Thought / B. SCQA 一页摘要 / C. MECE Issue Tree 视觉化 / D. 
 
 | 报告 | 评分 | 载体 |
 |---|---|---|
-| 玉佛禅寺 v3.0 战略洞察 | **105/120** | md + docx + HTML cockpit |
+| 某寺院 v3.0 战略洞察 | **105/120** | md + docx + HTML cockpit |
 
 Action Title 18 处 · SCQA 1 页 · MECE 议题树 1 张 · 附录 D 30 假设 · 演化表 v1→v2→v3
 
